@@ -1,5 +1,3 @@
-TPMCalculator
-===
 
 This program calculates the TPM values for the genes, transcripts, exons and introns 
 from NGS RNA-Seq aligned reads (BAM files). It also 
