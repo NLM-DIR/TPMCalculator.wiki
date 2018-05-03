@@ -24,3 +24,5 @@ TPMCalculator.
 After the installation of BAMTools go to the TPMCalculator folder and do make:
 
     make
+
+A bin folder will be created with the TPMCalculator executable.
