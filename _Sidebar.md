@@ -1,5 +1,5 @@
 * [Home](https://github.com/ncbi/TPMCalculator/wiki/)
 * [Installation](https://github.com/ncbi/TPMCalculator/wiki/Instalation)
-* [Output files](https://github.com/ncbi/TPMCalculator/wiki/Output-files)
 * [Usage](https://github.com/ncbi/TPMCalculator/wiki/Credits)
+* [Output files](https://github.com/ncbi/TPMCalculator/wiki/Output-files)
 * [Credits](https://github.com/ncbi/TPMCalculator/wiki/Credits)
