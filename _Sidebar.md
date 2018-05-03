@@ -1,1 +1,1 @@
-Installation https://github.com/ncbi/TPMCalculator/wiki/Instalation
+[Installation]https://github.com/ncbi/TPMCalculator/wiki/Instalation
