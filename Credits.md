@@ -1,5 +1,3 @@
-## Credits
-
 Roberto Vera Alvarez
 Email: veraalva@ncbi.nlm.nih.gov
 
