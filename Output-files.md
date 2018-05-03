@@ -1,5 +1,3 @@
-## Output files
-
 ### Output file: _gene.out
 This file is created per sample and includes the TPM values at gene or transcript level. 
 
