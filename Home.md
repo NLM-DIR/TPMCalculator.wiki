@@ -36,8 +36,8 @@ reported by TPMCalculator, HTSeq and featureCounts.
 Scatter plots for the correlation coefficients calculated between TPMCalculator and HTSeq, featureCounts and RSeQC
 
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/featureCounts_HTSeq.png" alt="Correlation Plot"  width="888" />
-<img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/" alt="Correlation Plot"  width="888" />
-<img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/" alt="Correlation Plot"  width="888" />
+<img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/FPKM_featureCounts.png" alt="Correlation Plot"  width="888" />
+<img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/FPKM_HTSeq.png" alt="Correlation Plot"  width="888" />
 
 
 TPMCalculator reduces the compute time and the resource requirements of RNA-Seq pipelines 
