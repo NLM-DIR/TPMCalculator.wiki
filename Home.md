@@ -23,7 +23,7 @@ used for TPM calculation.
 
 To validate our software, we calculate the Pearson correlation coefficient between TPM and FPKM 
 for normalized expression values using RNA-Seq data of 1,256 samples from 
-the TCGA-BRCA project.
+the TCGA-BRCA project. FPKM values were calculated using RSeQC.
 
 ![Correlation Plot](https://github.com/ncbi/TPMCalculator/raw/master/doc/TPMCalculator_RSeQC.png)
 
@@ -32,6 +32,13 @@ reported by TPMCalculator, HTSeq and featureCounts.
 
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/TPMCalculator_HTSEq.png" alt="Correlation Plot"  width="888" />
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/TPMCalculator_featureCounts.png" alt="Correlation Plot"  width="888" />
+
+Scatter plots for the correlation coefficients calculated between TPMCalculator and HTSeq, featureCounts and RSeQC
+
+<img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/featureCounts_HTSeq.png" alt="Correlation Plot"  width="888" />
+<img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/" alt="Correlation Plot"  width="888" />
+<img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/" alt="Correlation Plot"  width="888" />
+
 
 TPMCalculator reduces the compute time and the resource requirements of RNA-Seq pipelines 
 by eliminating multiple steps. For example, TPMCalculator processes BAM files of size 7.0 GB 
