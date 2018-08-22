@@ -45,6 +45,8 @@ Scatter plots for the correlation coefficients calculated between HTSeq and FPKM
 
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/FPKM_HTSeq.png" alt="Correlation Plot"  width="888" />
 
+<img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/TableS3.png" alt="Correlation Plot"  width="888" />
+
 ## Discussion
 
 TPMCalculator results were compared with three freely available popular tools used by the scientific community to count raw read counts or calculate FPKM values from RNA-seq aligned samples in BAM format. The comparison shows a high correlation between TPMCalculator and the rest of the three tools. 
