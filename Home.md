@@ -45,6 +45,8 @@ Scatter plots for the correlation coefficients calculated between HTSeq and FPKM
 
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/FPKM_HTSeq.png" alt="Correlation Plot"  width="888" />
 
+### Table S3: Correlation coefficient between TPMCalculator and the three tools for the samples with low correlation at least for one tool. Color scale: green high correlation and white low correlation
+
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/TableS3.png" alt="Correlation Plot"  width="888" />
 
 ## Discussion
