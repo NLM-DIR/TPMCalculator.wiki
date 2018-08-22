@@ -33,10 +33,16 @@ reported by TPMCalculator, HTSeq and featureCounts.
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/TPMCalculator_HTSEq.png" alt="Correlation Plot"  width="888" />
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/TPMCalculator_featureCounts.png" alt="Correlation Plot"  width="888" />
 
-Scatter plots for the correlation coefficients calculated between TPMCalculator, HTSeq, featureCounts and RSeQC
+Scatter plots for the correlation coefficients calculated between HTSeq and featureCounts
 
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/featureCounts_HTSeq.png" alt="Correlation Plot"  width="888" />
+
+Scatter plots for the correlation coefficients calculated between featureCounts and FPKM (RSeQC)
+
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/FPKM_featureCounts.png" alt="Correlation Plot"  width="888" />
+
+Scatter plots for the correlation coefficients calculated between HTSeq and FPKM (RSeQC)
+
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/FPKM_HTSeq.png" alt="Correlation Plot"  width="888" />
 
 
