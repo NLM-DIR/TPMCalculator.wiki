@@ -45,10 +45,13 @@ Scatter plots for the correlation coefficients calculated between HTSeq and FPKM
 
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/FPKM_HTSeq.png" alt="Correlation Plot"  width="888" />
 
+## Discussion
 
-TPMCalculator reduces the compute time and the resource requirements of RNA-Seq pipelines 
-by eliminating multiple steps. For example, TPMCalculator processes BAM files of size 7.0 GB 
-in ~20 minutes requiring only 4GB of RAM. 
+TPMCalculator results were compared with three freely available popular tools used by the scientific community to count raw read counts or calculate FPKM values from RNA-seq aligned samples in BAM format. The comparison shows a high correlation between TPMCalculator and the rest of the three tools. 
+However, few samples correlated with correlation coefficients below 0.2 while comparing HTSeq and featureCounts with TPMCalculator ExonReads at gene level. We summarized the correlation coefficients for those samples in Table S3. This table uses a 2-color scale for highlighting the results for an easy visual comparison. White was used for correlation coefficient equal to zero and green was used for correlation coefficient equal to one.
+Table S3 shows, for MAPQ values of 1, 3 and 255, that in all cases samples with low correlation between TPMCalculator and any of HTSeq or featureCounts have a high correlation with the other tool and with the FPKM values. For MAPQ equal 0 the same tendency remains between HTSeq and featureCounts results but the correlation with FPKM is not as high as in the previous discussed examples.
+We analyzed the low correlation samples with RSeQC quality control tools as described by Qi et al (Qi, et al., 2017). No differences were found while comparing those samples with the rest of the dataset that may produce the low correlation. We were not able to find the cause of this low correlation.
+A discussed before, TPMCalculator highly correlate with results obtained from very well tested tools for the quantification of mRNA abundance. However, TPMCalculator reports in one single analysis, raw read counts and TPM values for gene, transcripts, exon and introns. None of the currently available tools are able to generated a complete set of data for all genomic features as TPMCalculator does. Additionally, TPMCalculator reduces the compute time and the resource requirements of RNA-Seq pipelines by eliminating multiple steps. TPMCalculator processes BAM files of size 7.0 GB in ~20 minutes requiring only 4GB of RAM. 
 
 ## Credits
 
