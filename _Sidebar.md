@@ -4,4 +4,4 @@
 * [Usage](Usage)
 * [Output files](Output-files)
 * [Credits](Credits)
-* [Public Domain notice](Public Domain notice)
+* [Public Domain notice](Public-Domain-notice)
