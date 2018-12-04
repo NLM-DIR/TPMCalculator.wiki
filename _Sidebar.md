@@ -1,5 +1,6 @@
 * [Home](https://github.com/ncbi/TPMCalculator/wiki/)
 * [Validation](Validation)
+  - [UCSC hg19](Validation#validation-using-ucsc-hg19-genome-annotation)
 * [Installation](Installation)
 * [Usage](Usage)
 * [Output files](Output-files)
