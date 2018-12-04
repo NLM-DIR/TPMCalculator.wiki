@@ -30,3 +30,11 @@ Scatter plots for the correlation coefficients calculated between HTSeq and FPKM
 
 ## Validation using Gencode v25 genome annotation
 
+The correlation coefficient calculated for the raw read counts reported by TPMCalculator, HTSeq and featureCounts.
+
+<img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/Gencode_v25_TPMCalculator_HTSEq.png" alt="Correlation Plot"  width="888" />
+<img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/Gencode_v25_TPMCalculator_featureCounts.png" alt="Correlation Plot"  width="888" />
+
+Scatter plots for the correlation coefficients calculated between HTSeq and featureCounts
+
+<img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/Gencode_v25_featureCounts_HTSeq.png" alt="Correlation Plot"  width="888" />
