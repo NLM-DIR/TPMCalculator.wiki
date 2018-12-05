@@ -32,9 +32,13 @@ Scatter plots for the correlation coefficients calculated between HTSeq and FPKM
 
 The correlation coefficient calculated for the raw read counts reported by TPMCalculator, HTSeq and featureCounts.
 
+### Correlation plot for TPMCalculator vs RSeQC
 ![Correlation Plot](https://github.com/ncbi/TPMCalculator/raw/master/doc/Gencode_v25_TPMCalculator_RSeQC.png)
 
+### Correlation plot for TPMCalculator vs HTSeq
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/Gencode_v25_TPMCalculator_HTSEq.png" alt="Correlation Plot"  width="888" />
+
+### Correlation plot for TPMCalculator vs featureCounts
 <img src="https://github.com/ncbi/TPMCalculator/raw/master/doc/Gencode_v25_TPMCalculator_featureCounts.png" alt="Correlation Plot"  width="888" />
 
 Scatter plots for the correlation coefficients calculated between HTSeq and featureCounts
