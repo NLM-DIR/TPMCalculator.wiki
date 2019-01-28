@@ -2,6 +2,7 @@
 * [Validation](Validation)
   - [UCSC hg19](Validation#validation-using-ucsc-hg19-genome-annotation)
   - [Gencode v25](Validation#validation-using-gencode-v25-genome-annotation)
+  - [RNA-Seq Differential Gene Expression Analysis](RNA-Seq-Differential-Gene-Expression-Analysis)
 * [Installation](Installation)
 * [Usage](Usage)
 * [Output files](Output-files)
